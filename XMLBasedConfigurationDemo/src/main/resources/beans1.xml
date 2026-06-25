@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+
+<!--    If we don't give any id then spring doesn't create any id by itself-->
+<!--    A bean must have single id but can have multiple name-->
+<!--    <bean-->
+<!--            id="orderService1"-->
+<!--            name="order1 order2 order3"-->
+<!--            class="org.example.OrderService"/>-->
+<!--    <bean id="orderService2" class="org.example.OrderService"/>-->
+
+
+<!--    <bean id="paymentService" class="org.example.payment.PaymentService"/>-->
+
+<!--    <bean id="paymentService" class="org.example.payment.PaymentService">-->
+<!--        &lt;!&ndash;        <constructor-arg index="1" value="3"/>&ndash;&gt;-->
+<!--        &lt;!&ndash;        <constructor-arg index="0" value="UPI"/>&ndash;&gt;-->
+<!--        <constructor-arg name="type" value="UPI"/>-->
+<!--        <constructor-arg name="count" value="3"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="orderService" class="org.example.OrderService">-->
+<!--        <property name="payment" ref="paymentService"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="orderService" class="org.example.OrderService">-->
+<!--        <constructor-arg ref="paymentService"/>-->
+<!--    </bean>-->
+
+
+<!--    <bean id="uPIPaymetService" class="org.example.payment.UPIPaymentService" primary="true"/>-->
+<!--    <bean id="uPIPaymetService" class="org.example.payment.UPIPaymentService"/>-->
+<!--    <bean id="cardPaymetService" class="org.example.payment.CardPaymentService"/>-->
+
+<!--    <bean id="orderService" class="org.example.OrderService">-->
+<!--        <constructor-arg ref="cardPaymetService" />-->
+<!--    </bean>-->
+
+<!--    <bean id="userService" class="org.example.UserService" scope="prototype"/>-->
+<!--    <bean id="userService" class="org.example.UserService" scope="prototype">-->
+<!--        <constructor-arg value="Amit"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="userService" class="org.example.UserService" scope="prototype">-->
+<!--        <constructor-arg>-->
+<!--            <list>-->
+<!--                <value>Amit Sriwastav</value>-->
+<!--                <value>Rohan Mehra</value>-->
+<!--                <value>Raman Kumar</value>-->
+<!--                <value>Akash Patel</value>-->
+<!--            </list>-->
+<!--        </constructor-arg>-->
+<!--    </bean>-->
+
+<!--    <bean id="userService" class="org.example.UserService" scope="prototype">-->
+<!--        <constructor-arg>-->
+<!--            <map>-->
+<!--                <entry key="1" value="Raman"/>-->
+<!--                <entry key="2" value="Akash"/>-->
+<!--                <entry key="3" value="Ramneet"/>-->
+<!--                <entry key="4" value="Rohan"/>-->
+<!--            </map>-->
+<!--        </constructor-arg>-->
+<!--    </bean>-->
+
+<!--    <import resource="beans1.xml"/>-->
+<!--    <bean id="orderService" class="org.example.OrderService">-->
+<!--        <constructor-arg ref="cardService"/>-->
+<!--    </bean>-->
+
+
+</beans>
